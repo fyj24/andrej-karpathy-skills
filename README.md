@@ -125,9 +125,22 @@ echo "" >> CLAUDE.md
 curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md >> CLAUDE.md
 ```
 
-## Using with Cursor
+**Option C: GEMINI.md (for Gemini CLI)**
 
-This repository includes a committed Cursor project rule ([`.cursor/rules/karpathy-guidelines.mdc`](.cursor/rules/karpathy-guidelines.mdc)) so the same guidelines apply when you open the project in Cursor. See **[CURSOR.md](CURSOR.md)** for setup, using the rule in other projects, and how this relates to Claude Code.
+New project:
+```bash
+curl -o GEMINI.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/GEMINI.md
+```
+
+Existing project (append):
+```bash
+echo "" >> GEMINI.md
+curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/GEMINI.md >> GEMINI.md
+```
+
+## Using with Cursor or Gemini CLI
+
+This repository includes a committed Cursor project rule ([`.cursor/rules/karpathy-guidelines.mdc`](.cursor/rules/karpathy-guidelines.mdc)) and a Gemini CLI configuration file ([`GEMINI.md`](GEMINI.md)) so the same guidelines apply when you open the project in these tools. See **[CURSOR.md](CURSOR.md)** for Cursor setup. Gemini CLI automatically picks up `GEMINI.md` in the project root.
 
 ## Key Insight
 

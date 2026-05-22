@@ -125,9 +125,22 @@ echo "" >> CLAUDE.md
 curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md >> CLAUDE.md
 ```
 
-## 在 Cursor 中使用
+**选项 C：GEMINI.md（针对 Gemini CLI）**
 
-本仓库包含一个已提交的 Cursor 项目规则 ([`.cursor/rules/karpathy-guidelines.mdc`](.cursor/rules/karpathy-guidelines.mdc))，因此在 Cursor 中打开项目时同样适用这些指南。详情请参见 **[CURSOR.md](CURSOR.md)**，包括如何在其他项目中使用该规则，以及它与 Claude Code 的关系。
+新项目：
+```bash
+curl -o GEMINI.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/GEMINI.md
+```
+
+已有项目（追加）：
+```bash
+echo "" >> GEMINI.md
+curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/GEMINI.md >> GEMINI.md
+```
+
+## 在 Cursor 或 Gemini CLI 中使用
+
+本仓库包含一个已提交的 Cursor 项目规则 ([`.cursor/rules/karpathy-guidelines.mdc`](.cursor/rules/karpathy-guidelines.mdc)) 和一个 Gemini CLI 配置文件 ([`GEMINI.md`](GEMINI.md))，因此在这些工具中打开项目时同样适用这些指南。详情请参见 **[CURSOR.md](CURSOR.md)** 了解 Cursor 的设置。Gemini CLI 会自动读取项目根目录下的 `GEMINI.md`。
 
 ## 核心洞察
 
